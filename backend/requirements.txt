@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+qdrant-client
+sentence-transformers
+pypdf2
+python-multipart
+torch
+torchaudio
+torchvision
